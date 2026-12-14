@@ -86,11 +86,15 @@ This tool does not include commercial games or original game cinematics.
 
 ### Interfaz principal / Main interface
 
-![PSS Studio PS2](./20261214_125111.webp)
+PSS Studio PS2 v1.4 funcionando correctamente con FFmpeg.
+
+![PSS Studio PS2](./20261214_125111.jpg)
 
 ### Resultado de extracción / Extraction results
 
-![Extraction results](./20261214_125115.webp)
+Extracción de vídeo y audio en formatos MP4, M2V, WAV y SS2.
+
+![Extraction results](./20261214_125115.jpg)
 
 ## Créditos / Credits
 
