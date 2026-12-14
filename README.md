@@ -82,6 +82,18 @@ This tool does not include commercial games or original game cinematics.
 
 [YouTube - Nekochochas](https://www.youtube.com/@nekochochas)
 
+## Capturas / Screenshots
+
+### Interfaz principal
+Vista general de la herramienta lista para extraer o reconstruir cinemáticas PSS.
+
+![PSS Studio PS2 - Interfaz principal](screenshot-pss-main.webp)
+
+### Resultado de extracción
+Ejemplo real de salida generada por la aplicación: video, audio y recursos originales.
+
+![PSS Studio PS2 - Archivos extraídos](screenshot-pss-output.webp)
+
 ## Créditos / Credits
 
 Developed by Nekochochas.
