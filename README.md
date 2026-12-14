@@ -84,15 +84,13 @@ This tool does not include commercial games or original game cinematics.
 
 ## Capturas / Screenshots
 
-### Interfaz principal
-Vista general de la herramienta lista para extraer o reconstruir cinemáticas PSS.
+### Interfaz principal / Main interface
 
-![PSS Studio PS2 - Interfaz principal](screenshot-pss-main.webp)
+![PSS Studio PS2](./20261214_125111.webp)
 
-### Resultado de extracción
-Ejemplo real de salida generada por la aplicación: video, audio y recursos originales.
+### Resultado de extracción / Extraction results
 
-![PSS Studio PS2 - Archivos extraídos](screenshot-pss-output.webp)
+![Extraction results](./20261214_125115.webp)
 
 ## Créditos / Credits
 
