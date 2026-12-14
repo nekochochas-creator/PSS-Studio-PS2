@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Nekochochas-escudo-original.webp" width="200" alt="Nekochochas">
+</p>
+
 # PSS Studio PS2
 
 ### Developed by Nekochochas
